@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: etazhi-surgut
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: frankfurt
+    healthCheckPath: /listings
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЭТАЖИ СУРГУТ — недвижимость под ключ</title>
+  <meta name="description" content="Риелтор в Сургуте. Агрегируем объявления со всех площадок. Покупка, продажа, аренда — под ключ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#" class="logo">
+      <span class="logo-mark">//</span>
+      <span>ЭТАЖИ<em>.СУРГУТ</em></span>
+    </a>
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost">Связаться</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="eyebrow">Сургут · ХМАО · с 2014</span>
+      <h1>
+        Недвижимость<br />
+        <span class="accent">под&nbsp;ключ.</span>
+      </h1>
+      <p class="lead">
+        Собираем объявления со всех платформ — Avito, Циан, Домклик, Яндекс&nbsp;Недвижимость — в одном месте.
+        Сопровождаем сделку от просмотра до ключей.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-primary">Смотреть объекты</a>
+        <a href="#contact" class="btn btn-ghost">Подобрать квартиру</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1 248</b><span>объектов в базе</span></div>
+        <div><b>4</b><span>источника</span></div>
+        <div><b>24/7</b><span>обновление</span></div>
+      </div>
+    </div>
+    <div class="hero-floor" aria-hidden="true">
+      <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span>
+      <span>06</span><span>07</span><span>08</span><span>09</span><span>10+</span>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2 class="section-title"><span class="num">01</span> Почему мы</h2>
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="f-ico">◢</div>
+        <h3>Все площадки сразу</h3>
+        <p>Парсер собирает объявления с Avito, Циан, Домклик и Яндекс&nbsp;Недвижимости — без дублей.</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico">◣</div>
+        <h3>Только Сургут</h3>
+        <p>Знаем каждый микрорайон: от Энергетиков до 35&nbsp;мкр. Учитываем этаж, инсоляцию, шум.</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico">◤</div>
+        <h3>Под ключ</h3>
+        <p>Подбор, проверка юристом, ипотека, регистрация в Росреестре — одним договором.</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico">◥</div>
+        <h3>Без переплат</h3>
+        <p>Комиссия фиксированная. Цены сверяем с рыночной аналитикой в реальном времени.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <h2 class="section-title"><span class="num">02</span> Каталог</h2>
+
+    <div class="filters" role="tablist">
+      <button class="chip is-active" data-filter="all">Все</button>
+      <button class="chip" data-filter="1">1-комн.</button>
+      <button class="chip" data-filter="2">2-комн.</button>
+      <button class="chip" data-filter="3">3-комн.</button>
+      <button class="chip" data-filter="studio">Студии</button>
+    </div>
+
+    <div class="listings" id="listings">
+      <!-- карточки рендерит script.js -->
+    </div>
+
+    <div class="catalog-foot">
+      <button class="btn btn-ghost" id="loadMore">Показать ещё</button>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <h2 class="section-title"><span class="num">03</span> Как работаем</h2>
+    <ol class="steps">
+      <li><b>01</b><h4>Бриф</h4><p>Собираем требования: бюджет, район, этаж, сроки.</p></li>
+      <li><b>02</b><h4>Подборка</h4><p>Присылаем 5–10 вариантов со всех площадок за 24 часа.</p></li>
+      <li><b>03</b><h4>Просмотры</h4><p>Организуем показы, едем вместе, фиксируем минусы.</p></li>
+      <li><b>04</b><h4>Проверка</h4><p>Юрист проверяет ЕГРН, обременения, историю собственников.</p></li>
+      <li><b>05</b><h4>Сделка</h4><p>Ипотека, аванс, МФЦ, регистрация, получение ключей.</p></li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-box">
+      <h2>Оставьте заявку</h2>
+      <p>Перезвоним в течение 15 минут. Работаем с 9:00 до 21:00 по Сургуту.</p>
+      <form id="leadForm" class="lead-form">
+        <input type="text" name="name" placeholder="Ваше имя" required />
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+        <select name="goal" required>
+          <option value="">Что интересует?</option>
+          <option>Купить квартиру</option>
+          <option>Продать квартиру</option>
+          <option>Снять</option>
+          <option>Сдать</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Отправить</button>
+      </form>
+      <div class="contact-meta">
+        <a href="tel:+79222000000">+7 (922) 200-00-00</a>
+        <a href="mailto:hello@etazhi-surgut.ru">hello@etazhi-surgut.ru</a>
+        <span>г. Сургут, ул. Ленина, 1</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 ЭТАЖИ.СУРГУТ</span>
+    <span>made with <em style="color:var(--red)">▲</em> in Surgut</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
